@@ -208,14 +208,14 @@ export const LISTINGS: Record<string, Listing> = {
     ],
     description: 'Situated in a prime, highly accessible location in Ikate just off Chisco, Irene Apartment is a magnificent 3-bedroom luxury short-let suite designed for ultimate comfort, recreation, and effortless executive living. Featuring smart door lock technology for seamless self check-in, the residence offers expansive living spaces backed by 24/7 uninterrupted power, premium security, and lightning-fast Wi-Fi. Entertainment and fun abound with Netflix, DSTV, an in-house air hockey table, and an estate table tennis court. Enjoy the convenience of a fully equipped kitchen, water heating systems, professional housekeeping, dedicated car parking, and an on-site supermarket for all your daily needs. Whether traveling with family or colleagues, Irene Apartment provides an elite sanctuary of style and leisure in the heart of Lekki.',
   },
-  'Ketumi House': {
+  'Ketumi-house': {
     id: 'ketumi-house',
     title: 'Ketumi House',
     pricePerNight: 100,
     location: 'Ikate, Lagos',
     address: 'Ikate, Lekki, Lagos, Nigeria',
     type: 'apartment',
-    heroImage: '/assets/loft-stay/hero.jpeg',
+    heroImage: '/assets/loft-stay/hero.jpg',
     videoUrl: '/assets/loft-stay/walkthrough.mp4',
     gallery: [
       '/assets/loft-stay/living-room.jpg',
@@ -251,12 +251,12 @@ export const LISTINGS: Record<string, Listing> = {
   },
   'pisces': {
     id: 'pisces',
-    title: 'pisces',
+    title: 'Pisces',
     pricePerNight: 220000,
     location: 'Lekki Phase 1, Lagos',
     address: 'Lekki Phase 1, Lagos, Nigeria',
     type: 'apartment',
-    heroImage: '/assets/pisces/hero.jpeg',
+    heroImage: '/assets/pisces/hero.jpg',
     videoUrl: '/assets/pisces/walkthrough.mp4',
     gallery: [
       '/assets/pisces/living-room.jpg',
